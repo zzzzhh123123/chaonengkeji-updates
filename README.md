@@ -1,2 +1,8 @@
-# chaonengkeji-updates
-Chaonengkeji Windows client update releases
+# 超能科技更新仓库
+
+本仓库仅用于存放超能科技 Windows 客户端的版本更新文件。
+
+- 测试版本：`test-v*`
+- 正式版本：稳定版 Release
+
+本仓库不包含应用程序源代码。
